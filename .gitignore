@@ -15,3 +15,9 @@ backend/uploads/
 *.egg-info/
 .pytest_cache/
 workflow.md
+
+# Editor / tooling output
+.cursor/
+*.log
+frontend/tsconfig.tsbuildinfo
+*.tsbuildinfo
